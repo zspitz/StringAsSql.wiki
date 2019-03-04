@@ -1,5 +1,3 @@
-# Explicitly passing the connection
-
 All the methods on `SqlString` have overloads which take a `DbConnection`. This is useful when you don't want to set the global `ConnectionFactory` property, or you are using multiple connections:
 
 ```csharp
