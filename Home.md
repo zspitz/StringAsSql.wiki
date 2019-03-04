@@ -7,7 +7,7 @@ string connectionString = /* ... */;
 ConnectionFactory = () => new OleDbConnection(connectionString);
 ```
 
- (You can also [reuse the connection](Connection-reuse.md), or [Explicitly pass in the connection](explicitly-passing-the-connection.md).)
+ (You can also [reuse the connection](Connection-reuse), or [Explicitly pass in the connection](explicitly-passing-the-connection.md).)
 
  Then, you can execute multiple SQL statements:
 
