@@ -1,5 +1,3 @@
-# Basic usage
-
 First, set the global `ConnectionFactory` property, which will return a new connection on which to execute the SQL statement.
 ```csharp
 // using static StringAsSql
