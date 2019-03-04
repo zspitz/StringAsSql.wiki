@@ -15,5 +15,5 @@ The standard use case is to have `ConnectionFactory` return a new connection eac
   }
   ```
   
-* [Explicitly pass in the connection](explicitly-passing-the-connection.md) to the methods on `SqlString`
+* [Explicitly pass in the connection](Explicitly-passing-the-connection) to the methods on `SqlString`
 
