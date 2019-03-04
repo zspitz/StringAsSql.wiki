@@ -1,5 +1,3 @@
-# Constructing `DbParameter`s from objects
-
 One ore more **parameter object** can be passed into the `AsSql` method (or `SqlString` constructor), and `DbParameter`-derived instances will be added to the relevant comand's `Parameters` collection. The parameter object can be a collection of any of the following:
 * Provider-specific `DbParameter`-derived class
 * `KeyValuePair<string, T>`
@@ -29,4 +27,3 @@ If the provider supports **positional parameters**,  the collection can also con
 (Note that if the provider only supports positional parameters, passing in a plain object is not a good idea, since there is no guarentee of the order in which the properties will be returned, and thus no control over which parameter has whcih value.)
 
 For information about whether a given provider supports named or positional parameters, see [here](http://bobby-tables.com/adodotnet#placeholder-syntax).
-
