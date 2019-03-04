@@ -1,5 +1,3 @@
-# Reusing the same connection
-
 The above code opens a new connection and command for each SQL statement. If you want to reuse the same connection, you have two choices:
 
 * Set the `ConnectionFactory` to return the same connection each time, instead of a new connection
