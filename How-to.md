@@ -13,22 +13,32 @@
   </tr>
   <tr>
     <td>... and return a scalar value</td>
-    <td>`.ToScalar`</td>
-    <td>`"SELECT COUNT(*) FROM Persons".AsSql().ToScalar&lt;int&gt;();`</td>
+    <td><pre>.ToScalar</pre></td>
+    <td><pre lang="csharp">"SELECT COUNT(*) FROM Persons"
+    .AsSql()
+    .ToScalar&lt;int&gt;();</pre></td>
   </tr>
   <tr>
     <td>... and return one or more objects (of a named or anonymous type)</td>
-    <td>`.ToList`</td>
-    <td>`"SELECT * FROM Persons".ToList&lt;Person&gt;();`&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;or&lt;br&gt; `"SELECT * FROM Persons".ToList(new {LastName = "", FirstName = ""});`</td>
+    <td><pre>.ToList</pre></td>
+    <td><pre lang="csharp">"SELECT * FROM Persons"
+    .AsSql()
+    .ToList&lt;Person&gt;();</pre><br>&nbsp;&nbsp;&nbsp;&nbsp;or<br><pre lang="csharp">"SELECT * FROM Persons"
+    .AsSql()
+    .ToList(new {LastName = "", FirstName = ""});</pre></td>
   </tr>
   <tr>
     <td>... and return a `DataTable`</td>
-    <td>`.ToDataTable`</td>
-    <td>`"SELECT * FROM Persons".AsSql().ToDataTable();`</td>
+    <td><pre>.ToDataTable</pre></td>
+    <td><pre lang="csharp">"SELECT * FROM Persons"
+    .AsSql()
+    .ToDataTable();</pre></td>
   </tr>
   <tr>
     <td>... and iterate over the results without storing them in memory</td>
-    <td>`.WithRows`</td>
-    <td>`"SELECT * FROM Persons".WithRows(row =&gt; Console.WriteLine(row["LastName"]));`</td>
+    <td><pre>.WithRows</pre></td>
+    <td><pre lang="csharp">"SELECT * FROM Persons"
+    .AsSql()
+    .WithRows(row =&gt; Console.WriteLine(row["LastName"]));</pre></td>
   </tr>
 </table>
