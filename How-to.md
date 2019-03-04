@@ -39,6 +39,8 @@
     <td><pre>.WithRows</pre></td>
     <td><pre lang="csharp">"SELECT * FROM Persons"
     .AsSql()
-    .WithRows(row =&gt; Console.WriteLine(row["LastName"]));</pre></td>
+    .WithRows(
+      row =&gt; Console.WriteLine(row["LastName"])
+    );</pre></td>
   </tr>
 </table>
