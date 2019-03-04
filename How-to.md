@@ -23,7 +23,9 @@
     <td><pre>.ToList</pre></td>
     <td><pre lang="csharp">"SELECT * FROM Persons"
     .AsSql()
-    .ToList&lt;Person&gt;();</pre><br>&nbsp;&nbsp;&nbsp;&nbsp;or<br><pre lang="csharp">"SELECT * FROM Persons"
+    .ToList&lt;Person&gt;();</pre>
+<br>or:<br>
+    <pre lang="csharp">"SELECT * FROM Persons"
     .AsSql()
     .ToList(new {LastName = "", FirstName = ""});</pre></td>
   </tr>
