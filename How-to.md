@@ -35,7 +35,7 @@
     .ToDataTable();</pre></td>
   </tr>
   <tr>
-    <td>... and iterate over the results without storing them in memory</td>
+    <td>... and immediately iterate over the results without storing them in memory</td>
     <td><pre>.WithRows</pre></td>
     <td><pre lang="csharp">"SELECT * FROM Persons"
     .AsSql()
