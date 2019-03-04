@@ -14,7 +14,7 @@ ConnectionFactory = () => new OleDbConnection(connectionString);
 1. Wrap the string containing the SQL statement (or other provider-specific `CommandText`) in an `SqlString` (either using the `AsSql` extension method, or the `SqlString` constructor).
 
    * Optionally, pass in the `System.Data.CommandType`
-   * Optionally, pass in one or more objects [which will be used to construct parameters](parameter-objects.md)
+   * Optionally, pass in one or more objects [which will be used to construct parameters](Constructing-DbParameters-from-objects.md)
 
 2. Call [one of the various `SqlString` methods](how-to.md).
 
