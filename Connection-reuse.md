@@ -1,4 +1,4 @@
-The above code opens a new connection and command for each SQL statement. If you want to reuse the same connection, you have two choices:
+The standard use case is to have `ConnectionFactory` return a new connection each time it is called, thus running each statement on its own connection. If you want to reuse the same connection, you have two choices:
 
 * Set the `ConnectionFactory` to return the same connection each time, instead of a new connection
   ```csharp
