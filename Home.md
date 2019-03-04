@@ -16,7 +16,7 @@ ConnectionFactory = () => new OleDbConnection(connectionString);
    * Optionally, pass in the `System.Data.CommandType`
    * Optionally, pass in one or more objects [which will be used to construct parameters](Constructing-DbParameters-from-objects)
 
-2. Call [one of the various `SqlString` methods](How-to.md).
+2. Call [one of the various `SqlString` methods](How-to).
 
 ## Example
 
