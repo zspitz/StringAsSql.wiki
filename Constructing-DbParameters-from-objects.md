@@ -1,4 +1,5 @@
-One ore more **parameter objects** can be passed into the `AsSql` method (or `SqlString` constructor), and `DbParameter`-derived instances will be added to the relevant comand's `Parameters` collection. The parameter object can be a collection of any of the following:
+One ore more **parameter objects** can be passed into the `AsSql` method (or `SqlString` constructor). These will be used to construct instances of the provider-specific parameter class, which will be added command's `Parameters` collection. The parameter object can be a collection of any of the following:
+
 * Provider-specific `DbParameter`-derived class
 * `KeyValuePair<string, T>`
 * `Tuple<string, T ...>`
